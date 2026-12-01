@@ -1,5 +1,5 @@
-# window configuration / configuración de la ventana
-# window width: / ANCHO DE LA VENTANA (en píxeles)
-WINDOW_WIDTH = 1000
-WINDOW_HEIGHT = 1000
+"""Window and display configuration for ProNav 2D."""
+
+WINDOW_WIDTH = 1280
+WINDOW_HEIGHT = 840
 MAX_FPS = 60
