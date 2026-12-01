@@ -30,10 +30,16 @@ class FontBank:
     @staticmethod
     def _load(candidates: List[str], size: int, bold: bool = False) -> pygame.font.Font:
         for name in candidates:
-            matched = pygame.font.match_font(name, bold=bold)
-            if matched:
-                return pygame.font.Font(matched, size)
-        return pygame.font.SysFont("monospace", size, bold=bold)
+            try:
+                matched = pygame.font.match_font(name, bold=bold)
+                if matched:
+                    return pygame.font.Font(matched, size)
+            except Exception:
+                continue
+        try:
+            return pygame.font.SysFont("monospace", size, bold=bold)
+        except Exception:
+            return pygame.font.Font(None, size + 2)
 
 
 class ActionButton:
