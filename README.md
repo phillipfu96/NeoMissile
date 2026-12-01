@@ -4,6 +4,8 @@
 
 Uses 240 Hz RK4 integration with boost/sustain/coast motor stages, aerodynamic drag, seeker gimbal limits, and chaff/flare countermeasures.
 
+![Interface](docs/screenshot.png)
+
 ## Running
 
 Download `NeoMissile.exe` from [Releases](https://github.com/phillipfu96/NeoMissile/releases), or run from source:
